@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 定义渐变 -->
+  <defs>
+    <linearGradient id="oceanGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7FB3D5" />
+      <stop offset="50%" stop-color="#5499C7" />
+      <stop offset="100%" stop-color="#2874A6" />
+    </linearGradient>
+    <radialGradient id="glowGradient" cx="30%" cy="30%" r="70%" fx="30%" fy="30%">
+      <stop offset="0%" stop-color="#AED6F1" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#7FB3D5" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- 圆角矩形背景 -->
+  <rect x="0" y="0" width="1024" height="1024" rx="150" ry="150" fill="url(#oceanGradient)" />
+  
+  <!-- 添加光晕效果增强科技感 -->
+  <rect x="0" y="0" width="1024" height="1024" rx="150" ry="150" fill="url(#glowGradient)" />
+  
+  <!-- 添加几何线条增强科技感 -->
+  <path d="M100,200 L924,200" stroke="#AED6F1" stroke-width="1" stroke-opacity="0.15" />
+  <path d="M100,400 L924,400" stroke="#AED6F1" stroke-width="1" stroke-opacity="0.15" />
+  <path d="M100,600 L924,600" stroke="#AED6F1" stroke-width="1" stroke-opacity="0.15" />
+  <path d="M100,800 L924,800" stroke="#AED6F1" stroke-width="1" stroke-opacity="0.15" />
+  
+  <!-- 蓝色半圆形 -->
+  <path d="M543 142C361.48 142 214 289.48 214 471c0 181.52 147.48 329 329 329 181.52 0 329-147.48 329-329C872 289.48 724.52 142 543 142z" fill="#5DADE2" fill-opacity="0.7" />
+  
+  <!-- 白色圆角矩形 -->
+  <path d="M440 320h140c22.09 0 40 17.91 40 40v80c0 22.09-17.91 40-40 40H440c-22.09 0-40-17.91-40-40v-80c0-22.09 17.91-40 40-40z" fill="#FEFEFE" />
+  
+  <!-- 蓝色矩形 -->
+  <path d="M460 387h100v6H460z" fill="#3498DB" />
+  
+  <!-- 蓝色椭圆 -->
+  <path d="M475 408c4.09 1.81 6.66 4.19 9 8 0.63 5.03 0.03 7.96-3 12-2.75 3.21-5.03 3.87-9.25 4.44-4.93-0.58-7.55-2.72-10.75-6.44-1.24-3.71-1.46-6.1-1-10 4.08-6.36 7.34-8.52 15-8z" fill="#2E86C1" />
+</svg>

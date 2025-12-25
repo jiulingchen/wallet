@@ -1,0 +1,18 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+
+// 启用编译优化
+SWIFT_COMPILATION_MODE=wholemodule
+SWIFT_OPTIMIZATION_LEVEL=-O
+GCC_OPTIMIZATION_LEVEL=s
+
+// 禁用调试信息
+DEBUG_INFORMATION_FORMAT=dwarf-with-dsym
+ENABLE_NS_ASSERTIONS=NO
+MTL_ENABLE_DEBUG_INFO=NO
+
+// 启用位码
+ENABLE_BITCODE=YES
+
+// 启用链接时优化
+LLVM_LTO=YES

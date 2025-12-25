@@ -1,0 +1,13 @@
+diff --git a/android/src/main/java/com/dexterous/flutterlocalnotifications/FlutterLocalNotificationsPlugin.java b/android/src/main/java/com/dexterous/flutterlocalnotifications/FlutterLocalNotificationsPlugin.java
+index abcdefg..hijklmn 100644
+--- a/android/src/main/java/com/dexterous/flutterlocalnotifications/FlutterLocalNotificationsPlugin.java
++++ b/android/src/main/java/com/dexterous/flutterlocalnotifications/FlutterLocalNotificationsPlugin.java
+@@ -1019,7 +1019,7 @@ public class FlutterLocalNotificationsPlugin extends BroadcastReceiver
+                 if (largeIcon != null) {
+                   bigPictureStyle.bigLargeIcon(largeIcon);
+                 } else {
+-                  bigPictureStyle.bigLargeIcon(null);
++                  bigPictureStyle.bigLargeIcon((android.graphics.Bitmap)null);
+                 }
+               }
+             } 
